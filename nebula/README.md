@@ -1,5 +1,10 @@
 # addon-nebula
+
 Home Assistant addon for [slackhq/nebula](https://github.com/slackhq/nebula)
+
+This is forked from the original at <https://github.com/mr-ransel/addon-nebula.git>. It doesn't appear like the original author is maintaining the plugin.
+
+The only think it has changed is that it now uses v1.10.3 of nebula.
 
 There's always more development to go, but as far as my use cases go it appears fully functional. Open an issue if you find a bug or something it's unable to support from nebula.
 
@@ -11,7 +16,7 @@ Follow these steps to get the add-on installed on your system:
 
 1. Navigate in your Home Assistant frontend to **Settings** -> **Add-ons** -> **Add-on store**.
 2. Click the three dot menu on the top right corner
-3. Click Repositories, and paste "https://github.com/mr-ransel/addon-nebula" and hit Add
+3. Click Repositories, and paste "<https://github.com/ajkavanagh/addon-nebula>" and hit Add
 4. Return to the **Add-on store***
 5. Find the "Nebula" add-on and click it.
 6. Click on the "INSTALL" button.
@@ -32,4 +37,4 @@ see below. The basic thing to get the add-on running would be:
 This could definitely be improved, but it should be enough to get you started [here](/nebula/DOCS.md)
 
 [addon-badge]: https://my.home-assistant.io/badges/supervisor_addon.svg
-[addon]: https://my.home-assistant.io/redirect/supervisor_addon/?addon=ac13a23d_nebula&repository_url=https%3A%2F%2Fgithub.com%2Fmr-ransel%2Faddon-nebula
+[addon]: https://my.home-assistant.io/redirect/supervisor_addon/?addon=ac13a23d_nebula&repository_url=https%3A%2F%2Fgithub.com%2Fajkavanagh%2Faddon-nebula
